@@ -28,13 +28,7 @@ Hobbies.Software: App Development, Web Development, Open Source
 Hobbies.Hardware: PC Building, Overclocking
 
 Contact
-Email.Personal: your.email@example.com
-LinkedIn: your-linkedin-username
+Email.Personal: anujdatapro@gmail.com
 GitHub: anuj-Overclocked
 
-GitHub Stats
----------------------------------
-Repos:      13 (Public)
-Stars:      2
-Followers:  [Your Followers]
-Following:  [Your Following]
+
