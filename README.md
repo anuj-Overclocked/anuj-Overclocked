@@ -16,11 +16,10 @@
 ```text
 anuj-Overclocked@github
 -------------------------
-OS: Windows 11, Linux, Android
-Uptime: 20 years
+OS: Windows 11
 Host: Developer Student
 Kernel: Software Engineer
-IDE: VS Code, IntelliJ, Android Studio
+IDE: VS Code
 
 Languages.Programming: Java, Python, JavaScript, Dart, PHP, CSS, HTML
 Languages.Real: English, Hindi
